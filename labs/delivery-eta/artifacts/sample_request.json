@@ -1,0 +1,8 @@
+{
+  "order_id": "order-012601",
+  "customer_id": "user-4160",
+  "warehouse_id": "wh-4",
+  "decision_at": 1772668980,
+  "distance_km": 867.4558,
+  "weather": "rain"
+}

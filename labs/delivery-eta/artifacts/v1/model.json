@@ -1,0 +1,8 @@
+{
+  "kind": "median",
+  "intercept": 42.213882999999996,
+  "weights": [],
+  "fallback_hours": 42.213882999999996,
+  "radius": 21.565151000000007,
+  "fallback_radius": 21.565151000000007
+}

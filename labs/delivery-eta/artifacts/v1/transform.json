@@ -1,0 +1,9 @@
+{
+  "features": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "mean": [],
+  "scale": []
+}

@@ -1,0 +1,58 @@
+{
+  "seed": 2026,
+  "origin_utc": "2026-01-01T00:00:00+00:00",
+  "orders_per_day": 200,
+  "days": {"train_end": 42, "valid_end": 63, "test_end": 84, "replay_end": 112},
+  "generator": {
+    "warehouse_count": 6,
+    "warehouse_update_s": 10800,
+    "warehouse_ingest_max_s": 7200,
+    "order_ingest_max_s": 60,
+    "label_ingest_max_s": 3600,
+    "distance_km": [0, 1000],
+    "warehouse_load": [0, 1],
+    "rain_probability": 0.22,
+    "rain_probability_after_shift": 0.65,
+    "shift_day": 90,
+    "eta_formula": {"intercept": 12, "distance": 0.04, "load": 18, "rain": 6, "noise_sd": 3},
+    "eta_hours": [1, 168]
+  },
+  "training": {
+    "validation_calibration_start": 49,
+    "ridge_penalty": 1.0,
+    "complexity_gain_hours": 0.05,
+    "interval_coverage": 0.9,
+    "bootstrap_repeats": 1500,
+    "far_route_km": 800,
+    "high_load": 0.8
+  },
+  "service": {
+    "p95_budget_ms": 100,
+    "target_rps": 20,
+    "repeats": 3,
+    "requests_per_repeat": 100,
+    "warmup_requests": 20,
+    "client_workers": 8
+  },
+  "release": {
+    "shadow_days": 2,
+    "canary_share": 0.2,
+    "min_per_version": 25,
+    "error_rate_limit": 0.01,
+    "degraded_rate_limit": 0.05,
+    "consecutive_windows": 2,
+    "fault_replay_days": [4, 5],
+    "rain_drift_min_delta": 0.2,
+    "rain_drift_consecutive_days": 2
+  },
+  "update": {
+    "added_train_end": 94,
+    "calibration_end": 99,
+    "gate_end": 104,
+    "mae_max_hours": 3,
+    "underestimate_max_hours": 1.5,
+    "coverage_min": 0.88,
+    "width_max_hours": 11,
+    "max_regression_hours": 0.05
+  }
+}

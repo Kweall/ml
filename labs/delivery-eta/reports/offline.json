@@ -1,0 +1,134 @@
+{
+  "splits": {
+    "train": {
+      "start": "2026-01-01T00:00:00+00:00",
+      "end_exclusive": "2026-02-12T00:00:00+00:00",
+      "snapshot": "2026-02-12T00:00:00+00:00",
+      "total": 8400,
+      "included": 6800,
+      "excluded_immature": 1600,
+      "excluded_late_labels": 0
+    },
+    "validation_selection": {
+      "start": "2026-02-12T00:00:00+00:00",
+      "end_exclusive": "2026-02-19T00:00:00+00:00",
+      "snapshot": "2026-03-05T00:00:00+00:00",
+      "total": 1400,
+      "included": 1400,
+      "excluded_immature": 0,
+      "excluded_late_labels": 0
+    },
+    "validation_calibration": {
+      "start": "2026-02-19T00:00:00+00:00",
+      "end_exclusive": "2026-03-05T00:00:00+00:00",
+      "snapshot": "2026-03-05T00:00:00+00:00",
+      "total": 2800,
+      "included": 1200,
+      "excluded_immature": 1600,
+      "excluded_late_labels": 0
+    },
+    "test": {
+      "start": "2026-03-05T00:00:00+00:00",
+      "end_exclusive": "2026-03-26T00:00:00+00:00",
+      "snapshot": "2026-03-26T00:00:00+00:00",
+      "total": 4200,
+      "included": 2600,
+      "excluded_immature": 1600,
+      "excluded_late_labels": 0
+    }
+  },
+  "validation_mae": {
+    "median": 11.291836440714285,
+    "ridge": 2.434961286110657,
+    "interactions": 2.4317598174508754
+  },
+  "chosen": "ridge",
+  "test": {
+    "v1": {
+      "all": {
+        "n": 2600,
+        "mae_hours": 11.070226463461537,
+        "underestimate_hours": 5.846688097307695,
+        "underestimated": 1348,
+        "underestimate_rate": 0.5184615384615384,
+        "coverage": 0.9092307692307692,
+        "mean_width_hours": 43.13030200000002
+      },
+      "far": {
+        "n": 545,
+        "mae_hours": 15.777538618348629,
+        "underestimate_hours": 15.777538618348629,
+        "underestimated": 545,
+        "underestimate_rate": 1.0,
+        "coverage": 0.7889908256880734,
+        "mean_width_hours": 43.13030200000002
+      },
+      "rain": {
+        "n": 576,
+        "mae_hours": 11.004658475694447,
+        "underestimate_hours": 7.757646253472223,
+        "underestimated": 355,
+        "underestimate_rate": 0.6163194444444444,
+        "coverage": 0.9131944444444444,
+        "mean_width_hours": 43.13030200000002
+      },
+      "high_load": {
+        "n": 566,
+        "mae_hours": 11.692384722614841,
+        "underestimate_hours": 9.619360136042406,
+        "underestimated": 404,
+        "underestimate_rate": 0.7137809187279152,
+        "coverage": 0.8674911660777385,
+        "mean_width_hours": 43.130302000000015
+      }
+    },
+    "v2": {
+      "all": {
+        "n": 2600,
+        "mae_hours": 2.4162934805481324,
+        "underestimate_hours": 1.1827456467931035,
+        "underestimated": 1274,
+        "underestimate_rate": 0.49,
+        "coverage": 0.8942307692307693,
+        "mean_width_hours": 9.82617020828242
+      },
+      "far": {
+        "n": 545,
+        "mae_hours": 2.417178749994116,
+        "underestimate_hours": 1.2672051315365827,
+        "underestimated": 284,
+        "underestimate_rate": 0.5211009174311927,
+        "coverage": 0.8972477064220183,
+        "mean_width_hours": 9.826170208282418
+      },
+      "rain": {
+        "n": 576,
+        "mae_hours": 2.4751771147386328,
+        "underestimate_hours": 1.1288156369017885,
+        "underestimated": 264,
+        "underestimate_rate": 0.4583333333333333,
+        "coverage": 0.8871527777777778,
+        "mean_width_hours": 9.826170208282418
+      },
+      "high_load": {
+        "n": 566,
+        "mae_hours": 2.4610426747756255,
+        "underestimate_hours": 1.1493050332474117,
+        "underestimated": 276,
+        "underestimate_rate": 0.4876325088339223,
+        "coverage": 0.8957597173144877,
+        "mean_width_hours": 9.826170208282418
+      }
+    }
+  },
+  "paired_delta": {
+    "delta_hours": -8.653932982913407,
+    "ci95_hours": [
+      -8.852153175887718,
+      -8.476877142834345
+    ],
+    "unit": "UTC prediction day",
+    "blocks": 13,
+    "repeats": 1500
+  }
+}

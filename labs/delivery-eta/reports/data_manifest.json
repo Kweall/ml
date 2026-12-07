@@ -1,0 +1,19 @@
+{
+  "seed": 2026,
+  "code_sha256": "191aafabfb3ae36aab40ffc03500ea15c2ed61fb0c28a3849d162af8ec41e935",
+  "config_sha256": "236272a38d0243409c0da549cf4b84497ded8f3761754751474490dbb46e12cb",
+  "data": {
+    "orders.jsonl": {
+      "rows": 22400,
+      "sha256": "d3c4a4a066133ec196297bcf4a3a6fdf15f7d7221098502e007c81611b79faee"
+    },
+    "warehouse_events.jsonl": {
+      "rows": 5394,
+      "sha256": "cc13b42a02ed9f030ebf6241f50833d4aa1a03ce835275d25de495598f3a75f3"
+    },
+    "labels.jsonl": {
+      "rows": 22400,
+      "sha256": "716574a22404747ac01ade9289bf4f502f1bd34dacc633a63e065b0b365af9c0"
+    }
+  }
+}

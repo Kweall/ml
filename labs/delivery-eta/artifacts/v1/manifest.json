@@ -1,0 +1,19 @@
+{
+  "version": "v1",
+  "code_version": "191aafabfb3ae36aab40ffc03500ea15c2ed61fb0c28a3849d162af8ec41e935",
+  "features": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "data": {
+    "training_files": {
+      "orders.jsonl": "d3c4a4a066133ec196297bcf4a3a6fdf15f7d7221098502e007c81611b79faee",
+      "warehouse_events.jsonl": "cc13b42a02ed9f030ebf6241f50833d4aa1a03ce835275d25de495598f3a75f3",
+      "labels.jsonl": "716574a22404747ac01ade9289bf4f502f1bd34dacc633a63e065b0b365af9c0"
+    },
+    "warehouse_sha256": "cc13b42a02ed9f030ebf6241f50833d4aa1a03ce835275d25de495598f3a75f3"
+  },
+  "model_sha256": "32e1c3a9b1a3ec0d2e7f6aee34558e2f398c9457279201147e8849f3cd608376",
+  "transform_sha256": "a3eed64123aa852b65cdaef89ee4dd5f9c771ecde883e4fe84a1b6c9808576c4"
+}
